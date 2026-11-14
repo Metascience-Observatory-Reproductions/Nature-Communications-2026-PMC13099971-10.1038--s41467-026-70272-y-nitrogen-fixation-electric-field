@@ -1,0 +1,237 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1038--s41467-026-70272-y",
+  "run_id": "r_rng_2eb1a2b3aea24035",
+  "paper_metadata": {
+    "authors": "Shuyan Guo, Yuan Wang, Yuntian Guo, Bryan R. Goldsmith, Hao Zhao",
+    "journal": "Nature Communications",
+    "year": 2026,
+    "doi": "10.1038/s41467-026-70272-y",
+    "journal_normalized": "Nature Communications",
+    "authors_list": [
+      {
+        "given": "Shuyan",
+        "family": "Guo",
+        "full": "Shuyan Guo"
+      },
+      {
+        "given": "Yuan",
+        "family": "Wang",
+        "full": "Yuan Wang"
+      },
+      {
+        "given": "Yuntian",
+        "family": "Guo",
+        "full": "Yuntian Guo"
+      },
+      {
+        "given": "Bryan R.",
+        "family": "Goldsmith",
+        "full": "Bryan R. Goldsmith"
+      },
+      {
+        "given": "Hao",
+        "family": "Zhao",
+        "full": "Hao Zhao"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_41467_2026_70272_moesm3__figure_1e_matlab_0",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "41467_2026_70272_MOESM3_ESM.xlsx sheet Figure 1e, columns 'NO2 Conc. (ppm)', 'NO Conc. (p…",
+      "description": "41467_2026_70272_MOESM3_ESM.xlsx sheet Figure 1e, columns 'NO2 Conc. (ppm)', 'NO Conc. (ppm)': 1431 values in 2 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a MATLAB generator emits after rng(0) (largest residual 1.7e-08 of the value range; a chance match this close is expected about 10^-973 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "41467_2026_70272_MOESM3_ESM.xlsx sheet Figure 1e, columns 'NO2 Conc. (ppm)', 'NO Conc. (ppm)', cells B2:B720",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "41467_2026_70272_MOESM3_ESM.xlsx",
+        "page": null,
+        "generator": "matlab:normal",
+        "seed": 0,
+        "stream_position": 11505,
+        "n_values": 1431,
+        "n_blocks": 2,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 3232.4,
+        "log10_chance": -973.1,
+        "sheet": "Figure 1e",
+        "column": "NO2 Conc. (ppm)",
+        "cells": [
+          "B2:B720"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          7.5184,
+          9.7167,
+          -7.1724,
+          1.7808,
+          -3.9384,
+          11.4839,
+          13.828,
+          0.6988,
+          9.5484,
+          7.7202,
+          6.775,
+          9.8843,
+          8.9018,
+          5.909,
+          0.2861,
+          13.3728,
+          -1.2564,
+          4.0921,
+          2.5956,
+          10.4725
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          7.518371,
+          9.716721,
+          -7.17243,
+          1.780762,
+          -3.938357,
+          11.483941,
+          13.827999,
+          0.698764,
+          9.548404,
+          7.720181,
+          6.775004,
+          9.884294,
+          8.901819,
+          5.908982,
+          0.28609,
+          13.37283,
+          -1.256426,
+          4.092121,
+          2.595625,
+          10.472524
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "matlab:normal",
+            "seed": 0,
+            "offset": 11505,
+            "n": 719,
+            "obs_start": 0,
+            "obs_end": 719,
+            "axis": "column",
+            "family": "NO2 Conc. (ppm)",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 1.6736065403326232e-08,
+            "excess_bits": 3232.4293797028263,
+            "log10_chance": -973.0582021560672,
+            "loc": null,
+            "scale": null,
+            "a": 4.709998799064573,
+            "b": 5.820000084508884,
+            "max_abs_resid": 5.113884194607454e-05,
+            "tolerance": 0.05000000005000001,
+            "kit_block": "F1B1",
+            "clipped_indices": []
+          },
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "matlab:normal",
+            "seed": 0,
+            "offset": 11456,
+            "n": 712,
+            "obs_start": 0,
+            "obs_end": 712,
+            "axis": "column",
+            "family": "NO Conc. (ppm)",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 1.3405438937657676e-08,
+            "excess_bits": 3046.2586747360047,
+            "log10_chance": -917.0152356471446,
+            "loc": null,
+            "scale": null,
+            "a": 5.939999593422459,
+            "b": 6.2900002549894865,
+            "max_abs_resid": 5.069093267895397e-05,
+            "tolerance": 0.05000000005000001,
+            "kit_block": "F1B2",
+            "clipped_indices": []
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- matlab, seed 0: 2 matched block(s) ----\nrng(0);  % MATLAB\n# stream position 11456: sheet Figure 1e NO Conc. (ppm) axis column [family] obs[0:712] (source coordinate units; tier 1, n=712, max|resid|=5.07e-05)\n5.94 + 6.29*randn(712,1)\n# stream position 11505: sheet Figure 1e NO2 Conc. (ppm) axis column [family] obs[0:719] (source coordinate units; tier 1, n=719, max|resid|=5.11e-05)\n4.71 + 5.82*randn(719,1)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1",
+            "F1B2"
+          ],
+          "all_reproduced": false,
+          "python": null,
+          "r": null,
+          "octave": null,
+          "not_replayable": [
+            "F1B1",
+            "F1B2"
+          ]
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2026_70272_MOESM3_ESM.xlsx",
+          "cells": [
+            "B2:B720"
+          ],
+          "label": "NO2 Conc. (ppm)",
+          "approximate": false,
+          "sheet": "Figure 1e"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2026_70272_MOESM3_ESM.xlsx",
+          "cells": [
+            "C2:C713"
+          ],
+          "label": "NO Conc. (ppm)",
+          "approximate": false,
+          "sheet": "Figure 1e"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '41467_2026_70272_MOESM3_ESM.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/41467_2026_70272_MOESM3_ESM.xlsx, sheet 'Figure 1e').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_866aecbf187644d3",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1038--s41467-026-70272-y.xml: 0 table(s) with cells, 0 numeric column(s)/row(s) of 8 or more values searched; 41467_2026_70272_MOESM3_ESM.xlsx: 53 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T22:34:33+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Nitrogen fixation in a non-equilibrium spatially distributed electric field"
+}

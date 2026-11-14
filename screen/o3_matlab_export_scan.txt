@@ -1,0 +1,3 @@
+O3 Time 1-600: best |correlation| 0.233 (seed 344, start draw 1960) over 1105 seeds
+O3 Time 1500-1953: best |correlation| 0.251 (seed 954, start draw 13132) over 1105 seeds
+O3 Time 1700-1953: best |correlation| 0.322 (seed 185, start draw 6578) over 1105 seeds

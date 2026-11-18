@@ -12,6 +12,10 @@
 Shuyan Guo, Yuan Wang, Yuntian Guo, Bryan R. Goldsmith, Hao Zhao. "Nitrogen fixation in a non-equilibrium spatially distributed electric field". *Nature Communications* 17 (2026).
 DOI: [10.1038/s41467-026-70272-y](https://doi.org/10.1038/s41467-026-70272-y) · Europe PMC: [PMC13099971](https://europepmc.org/article/PMC/PMC13099971)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 The values are in the paper's Source Data workbook (`41467_2026_70272_MOESM3_ESM.xlsx`), sheet `Figure 1e`: columns `Time (s)`, `NO2 Conc. (ppm)`, `NO Conc. (ppm)`, `O3 Conc. (ppm)`, one row per second, values printed to 4 decimals. `fig1e.csv` is a transcription of the whole sheet (`transcribe.py`). The negative values are as published.
@@ -181,7 +185,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the 2023 National Key Research and Development Program of China (2023YFE0120900) and Office of Fusion Energy Sciences General Plasma Science program (Award Number DE-SC-0020232)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.

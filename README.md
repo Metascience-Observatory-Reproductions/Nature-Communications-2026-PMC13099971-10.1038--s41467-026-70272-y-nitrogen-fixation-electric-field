@@ -102,7 +102,7 @@ Generated values are `a + b*z`, rounded to 4 decimals here; `compare.csv` holds 
 
 - Run `replay.m` in MATLAB. It regenerates the draws with `rng(0); randn(13500,1)` and reports how many equal the stored file. This was not run in MATLAB here (no MATLAB on the machine); under Octave it uses the stored draws.
 - Compare with the instrument's raw trace and with the plotted Fig. 1e (not done).
-- The original screen tested 53 sequences in this workbook and flagged only these two columns (`screen/rngdetect_run_meta.json`); the other sheets were not searched further by hand.
+- The original screen tested 53 sequences in this workbook and flagged only these two columns (the screen's run record); the other sheets were not searched further by hand.
 
 ## Technical notes
 
